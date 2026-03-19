@@ -1,0 +1,56 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+body {
+    background-image: url(image/sky.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.home {
+    display: block;
+    margin: 50px;
+    height: 100px;
+}
+h1 {
+    font-size: 40px;
+}
+.input-data {
+    margin-top: 30px;
+}
+.input-data input {
+    width: 300px;
+    height: 10px;
+    padding: 10px;
+    border-radius: 10px;
+}
+.input-data button {
+    width: 100px;
+    height: 35px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(137, 137, 255);
+}
+.hasil {
+    margin: 0px 50px ;
+    position: relative;
+}
+.hasil h2 {
+    font-size: 40px;
+}
+.hasil h3 {
+    font-size: 35px;
+}
+.hasil h5 {
+    font-size: 30px;
+}
+.hasil h4 {
+    font-size: 25px;
+}
+.hasil p {
+    font-size: 20px;
+}
+.hasil img {
+    width: 50px;
+}
