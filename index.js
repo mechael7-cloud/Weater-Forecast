@@ -20,7 +20,7 @@ button.addEventListener("click", function () {
             <h3>Suhu: ${respone.main.temp} &deg;C</h3>
             <h5>Cuaca: ${respone.weather[0].main}</h5>
             <h4>Kelembapan: ${respone.main.humidity}%</h4>
-            <h4>Kecpatan angin: ${respone.wind.speed}</h4>
+            <h4>Kecepatan angin: ${respone.wind.speed}</h4>
             <p>Kordinat tempat ${respone.coord.lon}, ${respone.coord.lat}</p>`;
                 })
             .catch(error => console.log("error", error));
